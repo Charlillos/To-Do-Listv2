@@ -147,7 +147,7 @@
       <li>Revisar prioridad</li>
       <li>Marcar como entregada</li>
     </ol>
-    <button>Comenzar</button>
+    <a href="https://charlillos.github.io/To-Do-Listv3"><button>Comenzar</button></a>
   </div>
 </body>
 </html>
